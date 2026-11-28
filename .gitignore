@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.zip
+lambda_build/
+.pytest_cache/
+dist/
+build/
+.DS_Store
